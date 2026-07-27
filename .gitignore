@@ -1,45 +1,21 @@
-# =========================
-# Go build output
-# =========================
+# build
 *.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-*.test
 *.out
 
-# binary (네가 만든 실행파일)
-mycontainer
-container-runtime
-
-# =========================
-# Go modules
-# =========================
-go.sum
-
-# =========================
-# config (개인 실행 설정)
-# =========================
-config.json
-
-# =========================
-# root filesystem (용량 큼)
-# =========================
-rootfs/
-
-# =========================
-# Editor / OS files
-# =========================
-*.swp
-*.swo
-*~
+# editor
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# system
 .DS_Store
 
-# =========================
-# Logs / temp
-# =========================
+# binary
+go_project
+
+# container
+rootfs/
+
+# log
 *.log
-tmp/

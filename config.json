@@ -1,0 +1,9 @@
+{
+  "hostname": "mycontainer",
+  "container_id": "mycontainer",
+  "rootfs": "rootfs",
+  "memory_max": "268435456",
+  "pids_max": "64",
+  "command": ["/bin/sh"],
+  "cpu_max": "50000 100000"
+}
