@@ -137,7 +137,7 @@ cmake --build build/ai --parallel
 sudo ./setup_busybox_rootfs.sh
 ```
 
-> `setup_busybox_rootfs.sh`는 기본 `inference-runner`를 복사합니다. **PHI 추론에는** 추가로 `build/ai/phi-inference-runner`와 해당 실행 파일의 공유 라이브러리를 RootFS의 `/bin/phi-inference-runner`에서 실행할 수 있도록 준비해야 합니다. 현재 저장소에 별도의 일괄 PHI 환경 설치 스크립트가 완성되어 있지는 않습니다.
+> `setup_busybox_rootfs.sh`는 기본 `inference-runner`를 복사합니다. PHI 추론에는 추가로 `build/ai/phi-inference-runner`와 해당 실행 파일의 공유 라이브러리를 RootFS의 `/bin/phi-inference-runner`에서 실행할 수 있도록 준비해야 합니다. 현재 저장소에 별도의 일괄 PHI 환경 설치 스크립트가 완성되어 있지는 않습니다.
 
 ## 시연 방법
 
