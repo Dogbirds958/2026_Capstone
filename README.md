@@ -201,7 +201,7 @@ sudo env MINI_CONTAINER_CONFIG="$PWD/config.phi.json" \
 ./bin/phi-eval
 ```
 
-`tests/phi_ai/evaluation.json`의 가상 의료 문장 10개를 기반으로 엔티티의 **유형과 위치가 모두 일치하는지** 검사합니다.
+`tests/phi_ai/evaluation.json`의 가상 의료 문장 10개를 기반으로 엔티티의 검사합니다
 
 | 지표 | Go 규칙 기반 | AI + Go 통합 |
 | --- | ---: | ---: |
@@ -211,6 +211,3 @@ sudo env MINI_CONTAINER_CONFIG="$PWD/config.phi.json" \
 | Precision | 100.00% | 100.00% |
 | Recall | 90.00% | 90.00% |
 | F1 Score | 94.74% | 94.74% |
-
-
-본 저장소는 **졸업작품 연구·개발 및 기능 시연을 위한 프로토타입**입니다. 실사용 의료 개인정보 보호 솔루션으로 인증되거나 검증된 제품이 아닙니다.
