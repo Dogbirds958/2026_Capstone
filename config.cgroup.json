@@ -1,0 +1,18 @@
+{
+  "hostname": "medical-ai-container",
+  "rootfs": "./busybox-rootfs",
+  "command": [
+    "/bin/sh",
+    "-c",
+    "echo 'Cgroup test running'; /bin/busybox sleep 30"
+  ],
+  "model": {
+    "host_path": "./model-store/simple-classifier/1.0.0",
+    "container_path": "/models/current",
+    "read_only": true
+  },
+  "memory_max": "1073741824",
+  "pids_max": "64",
+  "cpu_max": "50000 100000",
+  "container_id": "capstone-cgroup-test"
+}

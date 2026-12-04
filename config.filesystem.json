@@ -1,0 +1,18 @@
+{
+  "hostname": "medical-ai-container",
+  "rootfs": "./busybox-rootfs",
+  "command": [
+    "/bin/sh",
+    "-c",
+    "\n    echo \"=== Filesystem Isolation Test ===\"\n\n    if [ -f /tmp/capstone-host-secret.txt ]; then\n        echo \"[FAIL] Host test file is visible\"\n    else\n        echo \"[PASS] Host test file is not visible\"\n    fi\n\n    echo \"=== Model Read-only Test ===\"\n\n    if touch /models/current/write-test 2>/dev/null; then\n        echo \"[FAIL] Model directory is writable\"\n        rm -f /models/current/write-test\n    else\n        echo \"[PASS] Model directory is not writable\"\n    fi\n    "
+  ],
+  "model": {
+    "host_path": "./model-store/simple-classifier/1.0.0",
+    "container_path": "/models/current",
+    "read_only": true
+  },
+  "memory_max": "1073741824",
+  "pids_max": "64",
+  "cpu_max": "50000 100000",
+  "container_id": "capstone-filesystem-test"
+}

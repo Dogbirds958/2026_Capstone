@@ -1,0 +1,24 @@
+{
+  "hostname": "medical-ai-container",
+  "rootfs": "./busybox-rootfs",
+  "command": [
+    "/bin/phi-inference-runner",
+    "--model",
+    "/models/current/model.onnx",
+    "--input-ids",
+    "/models/current/test_input_ids.bin",
+    "--attention-mask",
+    "/models/current/test_attention_mask.bin",
+    "--sequence-length",
+    "30"
+  ],
+  "model": {
+    "host_path": "/home/kw2019202038/Desktop/Capstone/Capstone_2026/model-store/transformer-deid/distilbert",
+    "container_path": "/models/current",
+    "read_only": true
+  },
+  "memory_max": "2147483648",
+  "pids_max": "64",
+  "cpu_max": "max 100000",
+  "container_id": "capstone-phi-inference"
+}
