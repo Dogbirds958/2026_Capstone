@@ -1,0 +1,53 @@
+# Python virtual environment
+.venv/
+.venv-phi-ai/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Compiled binaries
+bin/
+*.exe
+*.out
+
+# Temporary build files
+build/
+tmp/
+
+# AI model files
+*.onnx
+*.bin
+*.pt
+*.pth
+*.safetensors
+
+# Local model storage
+model-store/
+
+# Backup files
+*.bak
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+config.local.json
+
+# Personal or medical data
+save.json
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db

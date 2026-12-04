@@ -1,0 +1,61 @@
+[
+  {
+    "text": "Patient John Smith visited Boston General Hospital.",
+    "entities": [
+      {"text": "John Smith", "type": "NAME"},
+      {"text": "Boston", "type": "LOCATION"}
+    ]
+  },
+  {
+    "text": "Patient Name: Emily Wilson",
+    "entities": [
+      {"text": "Emily Wilson", "type": "NAME"}
+    ]
+  },
+  {
+    "text": "His phone number is 555-123-4567.",
+    "entities": [
+      {"text": "555-123-4567", "type": "PHONE"}
+    ]
+  },
+  {
+    "text": "Contact email: john.smith@example.com",
+    "entities": [
+      {"text": "john.smith@example.com", "type": "EMAIL"}
+    ]
+  },
+  {
+    "text": "The patient visited on March 12, 2024.",
+    "entities": [
+      {"text": "March 12, 2024", "type": "DATE"}
+    ]
+  },
+  {
+    "text": "Patient ID: P123456",
+    "entities": [
+      {"text": "P123456", "type": "PATIENT_ID"}
+    ]
+  },
+  {
+    "text": "환자명: 홍길동",
+    "entities": [
+      {"text": "홍길동", "type": "NAME"}
+    ]
+  },
+  {
+    "text": "연락처: 010-1234-5678",
+    "entities": [
+      {"text": "010-1234-5678", "type": "PHONE"}
+    ]
+  },
+  {
+    "text": "주민등록번호: 900101-1234567",
+    "entities": [
+      {"text": "900101-1234567", "type": "RRN"}
+    ]
+  },
+  {
+    "text": "The patient has no identifying information.",
+    "entities": []
+  }
+]
